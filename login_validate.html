@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameZone Log_in Page</title>
+    <link rel="stylesheet" href="login_validate.css" type="text/css">
+</head>
+    <style>
+        body{
+            background-image: url("login_background_image.jpg");
+            background-size: 100%;
+            background-repeat: no-repeat;
+        }
+    </style>
+<body>
+    <div class="login-wrapper">
+    <form class="login-form" onsubmit="return validate_Form()">
+        <h2>GameZone Login</h2>
+    <div class="input-group">
+        <label for="User_name">Username</label>
+        <input type="text" id="User_name" placeholder="Enter Your Name" name="username">
+    </div>
+    <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter Your Password" name="password">
+    </div>
+    <div class="submit-group">
+        <button type="submit">Sign In</button>
+    </div>
+    <div class="Create_Account">
+        don't have an account <a href="https://gamezone.ge/profiles-add-ka/">Register</a>
+    </div>
+  </form>
+  <script src="login_validate.js" type="text/javascript"></script>
+</div>
+</body>
+</html>

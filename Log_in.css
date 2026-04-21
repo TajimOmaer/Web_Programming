@@ -1,0 +1,63 @@
+body {
+  margin: 300;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.login-form {
+  background-color: rgba(213, 213, 213, 0.7);
+  padding: 50px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,100);
+  width: 100%;
+  max-width: 350px;
+}
+
+h2 { 
+    margin-top: 0; 
+    color: #0b0a0a; 
+    text-align: center;
+}
+
+.input-group { 
+    margin-bottom: 24px; 
+}
+
+label { 
+    display: block; 
+    margin-bottom: 8px; 
+    color: black; 
+}
+
+input {
+  width: 100%;
+  padding: 9.6px;
+  border: none;
+  border-radius: 10px;
+  box-sizing: border-box; 
+}
+
+button {
+  width: 100%;
+  padding: 9.6px;
+  background-color: blue;
+  color: white;
+  border: none;
+  box-sizing: border-box;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.Create_Account {
+    text-align: center;
+    padding: 9.6px;
+    margin-top: 16px;
+}
+
+.Create_Account a {
+  text-decoration: none;
+  color: blue;
+  font-size: 18px;
+}

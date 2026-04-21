@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Basic Programming in JavaScript</title>
+</head>
+<body>
+<h2>JavaScript Basic Programs</h2>
+<script>
+// 1. Prime Number Check
+function checkPrime(num){
+    let isPrime = true;
+    if(num <= 1){
+        isPrime = false;
+    } else {
+        for(let i = 2; i < num; i++){
+            if(num % i == 0){
+                isPrime = false;
+                break;
+            }
+        }
+    }
+    document.write("Prime Check (" + num + "): " + (isPrime ? "Prime" : "Not Prime") + "<br>");
+}
+// 2. Palindrome (Number/String)
+function checkPalindrome(str){
+    let reversed = "";
+    for(let i = str.length - 1; i >= 0; i--){
+        reversed += str[i];
+    }
+    if(str == reversed){
+        document.write("Palindrome (" + str + "): Yes<br>");
+    } else {
+        document.write("Palindrome (" + str + "): No<br>");
+    }
+}
+// 3. Odd or Even
+function checkOddEven(num){
+    if(num % 2 == 0){
+        document.write(num + " is EVEN<br>");
+    } else {
+        document.write(num + " is ODD<br>");
+    }
+}
+// 4. Most Frequent Letter
+function mostFrequent(str){
+    let freq = {};
+    let maxChar = '';
+    let maxCount = 0;
+    for(let i = 0; i < str.length; i++){
+        let ch = str[i];
+        if(ch != ' '){
+            if(freq[ch]){
+                freq[ch]++;
+            } else {
+                freq[ch] = 1;
+            }
+            if(freq[ch] > maxCount){
+                maxCount = freq[ch];
+                maxChar = ch;
+            }
+        }
+    }
+    document.write("Most Frequent Letter: " + maxChar + " (" + maxCount + " times)<br>");
+}
+// 5. Capitalize First, Middle, Last Letters
+function specialCapitalize(sentence){
+    let arr = sentence.split("");
+    let len = arr.length;
+    if(len > 0){
+        arr[0] = arr[0].toUpperCase();
+        arr[Math.floor(len/2)] = arr[Math.floor(len/2)].toUpperCase();
+        arr[len-1] = arr[len-1].toUpperCase();
+    }
+    document.write("Special Capitalized: " + arr.join("") + "<br>");
+}
+// 6. Factorial
+function factorial(n){
+    let fact = 1;
+    for(let i = 1; i <= n; i++){
+        fact *= i;
+    }
+    document.write("Factorial of " + n + " = " + fact + "<br>");
+}
+// 7. Fibonacci
+function fibonacci(n){
+    let a = 0, b = 1;
+    document.write("Fibonacci: ");
+    for(let i = 1; i <= n; i++){
+        document.write(a + " ");
+        let next = a + b;
+        a = b;
+        b = next;
+    }
+    document.write("<br>");
+}
+// 8. Student Grading System
+function studentGrade(marks){
+    let grade;
+    if(marks >= 80) grade = "A+";
+    else if(marks >= 70) grade = "A";
+    else if(marks >= 60) grade = "A-";
+    else if(marks >= 50) grade = "B";
+    else if(marks >= 40) grade = "C";
+    else grade = "F";
+    document.write("Marks: " + marks + " Grade: " + grade + "<br>");
+}
+checkPrime(7);
+checkPalindrome("madam");
+checkOddEven(10);
+mostFrequent("javascript programming");
+specialCapitalize("hello world");
+factorial(5);
+fibonacci(7);
+studentGrade(85);
+</script>
+</body>
+</html>
